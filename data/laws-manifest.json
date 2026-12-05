@@ -1,13 +1,19 @@
 {
-  "collectedAt": "2026-12-03T20:26:27.794Z",
+  "collectedAt": "2026-12-05T02:17:14.843Z",
   "requested": 44,
-  "collected": 44,
+  "collected": 43,
   "parsedAsBlob": [],
   "paramUsed": {
-    "MST": 32,
+    "MST": 31,
     "ID": 12
   },
   "emptyBody": [],
-  "totalArticles": 1698,
-  "failed": []
+  "totalArticles": 1584,
+  "failed": [
+    {
+      "name": "장애인고용촉진 및 직업재활법",
+      "target": "law",
+      "reason": "fetch failed [UND_ERR_CONNECT_TIMEOUT]"
+    }
+  ]
 }
