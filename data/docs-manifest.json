@@ -1,16 +1,37 @@
 {
-  "collectedAt": "2026-12-15T14:55:37.942Z",
+  "collectedAt": "2026-12-16T09:08:00.593Z",
   "converterVersion": 6,
   "targets": 73,
   "converted": 73,
-  "reusedFromCache": 73,
-  "totalArticles": 3084,
-  "totalSupplementArticles": 713,
-  "needsOriginal": 1791,
+  "reusedFromCache": 70,
+  "totalArticles": 3093,
+  "totalSupplementArticles": 715,
+  "needsOriginal": 1796,
   "failed": [],
   "lowYield": [],
   "mergeCandidates": [],
   "byKey": {
+    "08FCD50E7FD69F07CE48": {
+      "docKey": "임금피크제운영규정시행규칙",
+      "sha256": "305220e4cda01443e0ac2149cbd592f6ca8c8b98a29b3dbf4db443a36d82f409",
+      "ver": 6,
+      "articles": 7,
+      "supplements": 2
+    },
+    "719692A3E9B934E42235": {
+      "docKey": "상임이사추천위원회운영규칙",
+      "sha256": "091d192d5fa5937a6cfda35093b448fdb0d9c792c5ff41a3ba506ebbad835e0f",
+      "ver": 6,
+      "articles": 16,
+      "supplements": 0
+    },
+    "06196008DAE77A5C463A": {
+      "docKey": "위임전결업무처리규칙",
+      "sha256": "8d177c11f47099b8661776694124aa5a232af15aef02a65d011ec51a5079d684",
+      "ver": 6,
+      "articles": 13,
+      "supplements": 36
+    },
     "285EDE002F30ABACB52D": {
       "docKey": "인사규정시행규칙",
       "sha256": "67ebd10aaece0149b5da51eda8d7c9b10259243105d7b67460b07054d584e8a4",
@@ -200,26 +221,12 @@
       "articles": 34,
       "supplements": 2
     },
-    "E730106AD03F9F2E582A": {
-      "docKey": "위임전결업무처리규칙",
-      "sha256": "84ababd18a857f7ababa684aea8bd5b58ec81127303a961597a39e17174772e6",
-      "ver": 6,
-      "articles": 13,
-      "supplements": 34
-    },
     "21FE875CFD5B9C268798": {
       "docKey": "장애인취업지원업무처리규칙",
       "sha256": "35388dc08072427e4a7027d565c05cb49d05a38a01c04b8609d4afbf599224e6",
       "ver": 6,
       "articles": 148,
       "supplements": 25
-    },
-    "8C264826791E53B35BEC": {
-      "docKey": "임금피크제운영규정시행규칙",
-      "sha256": "7adb151e530c87bc5325b1025913daf9b405a1847f2dc4e8efdb662f5da778d4",
-      "ver": 6,
-      "articles": 7,
-      "supplements": 2
     },
     "8E1A8C1DE6D346F6D844": {
       "docKey": "장애인고용장려금지급업무처리규칙",
@@ -514,13 +521,6 @@
       "ver": 6,
       "articles": 13,
       "supplements": 8
-    },
-    "B4D64E82F9BF51630709": {
-      "docKey": "신분증규칙",
-      "sha256": "bfc1429b6dc19453c5332cfe836f5d9c479fb04101bb97f29dd5147ff1616aee",
-      "ver": 6,
-      "articles": 7,
-      "supplements": 0
     }
   }
 }

@@ -1,6 +1,60 @@
 [
   {
     "boardId": "innerlaw",
+    "postedDate": "2026-12-16",
+    "files": [
+      {
+        "key": "08FCD50E7FD69F07CE48",
+        "name": "임금피크제 운영규정 시행규칙 (20261207개정).hwpx",
+        "url": "https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=08FCD50E7FD69F07CE48"
+      }
+    ],
+    "docName": "임금피크제 운영규정 시행규칙",
+    "lawNo": 901,
+    "effectiveDate": "2026-12-07",
+    "dateKind": "개정",
+    "raw": "임금피크제 운영규정 시행규칙(규칙 제901호, 개정: 2026.12.07)",
+    "docKey": "임금피크제운영규정시행규칙",
+    "status": "현행"
+  },
+  {
+    "boardId": "innerlaw",
+    "postedDate": "2026-12-16",
+    "files": [
+      {
+        "key": "719692A3E9B934E42235",
+        "name": "상임이사 추천위원회 운영규칙 (20261207 개정).hwpx",
+        "url": "https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=719692A3E9B934E42235"
+      }
+    ],
+    "docName": "상임이사 추천위원회 운영규칙",
+    "lawNo": 900,
+    "effectiveDate": "2026-12-07",
+    "dateKind": "개정",
+    "raw": "상임이사 추천위원회 운영규칙(규칙 제900호, 개정: 2026.12.07)",
+    "docKey": "상임이사추천위원회운영규칙",
+    "status": "현행"
+  },
+  {
+    "boardId": "innerlaw",
+    "postedDate": "2026-12-16",
+    "files": [
+      {
+        "key": "06196008DAE77A5C463A",
+        "name": "위임전결업무처리규칙 (20261130 개정).hwpx",
+        "url": "https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=06196008DAE77A5C463A"
+      }
+    ],
+    "docName": "위임전결업무처리규칙",
+    "lawNo": 899,
+    "effectiveDate": "2026-11-30",
+    "dateKind": "개정",
+    "raw": "위임전결업무처리규칙(규칙 제899호, 개정: 2026.11.30.)",
+    "docKey": "위임전결업무처리규칙",
+    "status": "현행"
+  },
+  {
+    "boardId": "innerlaw",
     "postedDate": "2026-11-25",
     "files": [
       {
@@ -627,7 +681,7 @@
     "dateKind": "개정",
     "raw": "위임전결업무처리규칙(규칙 제870호, 개정: 2026. 1. 21.)",
     "docKey": "위임전결업무처리규칙",
-    "status": "현행"
+    "status": "연혁"
   },
   {
     "boardId": "innerlaw",
@@ -753,7 +807,7 @@
     "dateKind": "개정",
     "raw": "임금피크제 운영규정 시행규칙(규칙 제863호, 개정: 2025. 12. 31.)",
     "docKey": "임금피크제운영규정시행규칙",
-    "status": "현행"
+    "status": "연혁"
   },
   {
     "boardId": "innerlaw",
@@ -3357,24 +3411,6 @@
     "postedDate": "2023-01-02",
     "files": [
       {
-        "key": "7A728D15B51B8D922920",
-        "name": "2022_746_보수규정시행규칙(221229).hwpx",
-        "url": "https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=7A728D15B51B8D922920"
-      }
-    ],
-    "docName": "보수규정 시행규칙",
-    "lawNo": 746,
-    "effectiveDate": "2023-01-01",
-    "dateKind": "시행",
-    "raw": "보수규정 시행규칙(규칙 제746호, 시행: 2023. 1. 1.)",
-    "docKey": "보수규정시행규칙",
-    "status": "연혁"
-  },
-  {
-    "boardId": "innerlaw",
-    "postedDate": "2023-01-02",
-    "files": [
-      {
         "key": "3B151B98A55D48485D8D",
         "name": "2022_규정234_퇴직금규정(221228).hwpx",
         "url": "https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=3B151B98A55D48485D8D"
@@ -3404,6 +3440,24 @@
     "dateKind": "시행",
     "raw": "보수규정(규정 제233호, 시행: 2022. 12. 28.)",
     "docKey": "보수규정",
+    "status": "연혁"
+  },
+  {
+    "boardId": "innerlaw",
+    "postedDate": "2023-01-02",
+    "files": [
+      {
+        "key": "7A728D15B51B8D922920",
+        "name": "2022_746_보수규정시행규칙(221229).hwpx",
+        "url": "https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=7A728D15B51B8D922920"
+      }
+    ],
+    "docName": "보수규정 시행규칙",
+    "lawNo": 746,
+    "effectiveDate": "2023-01-01",
+    "dateKind": "시행",
+    "raw": "보수규정 시행규칙(규칙 제746호, 시행: 2023. 1. 1.)",
+    "docKey": "보수규정시행규칙",
     "status": "연혁"
   },
   {
@@ -3537,42 +3591,6 @@
     "postedDate": "2022-10-27",
     "files": [
       {
-        "key": "00280D4645A4D1F1D402",
-        "name": "2022_735_공익신고 처리 및 신고자 보호 등에 관한 운영규칙(221011).hwpx",
-        "url": "https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=00280D4645A4D1F1D402"
-      }
-    ],
-    "docName": "공익신고 처리 및 신고자 보호 등에 관한 운영규칙",
-    "lawNo": 735,
-    "effectiveDate": "2022-10-11",
-    "dateKind": "개정",
-    "raw": "공익신고 처리 및 신고자 보호 등에 관한 운영규칙(제735호, 개정: 2022. 10. 11.)",
-    "docKey": "공익신고처리신고자보호등에관한운영규칙",
-    "status": "연혁"
-  },
-  {
-    "boardId": "innerlaw",
-    "postedDate": "2022-10-27",
-    "files": [
-      {
-        "key": "79FBF91DD75BEE82BF81",
-        "name": "2022_736_부패행위 신고 접수처리 및 신고자 보호 등에 관한 운영규칙(221011).hwpx",
-        "url": "https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=79FBF91DD75BEE82BF81"
-      }
-    ],
-    "docName": "부패행위 신고 접수처리 및 신고자 보호 등에 관한 운영규칙",
-    "lawNo": 736,
-    "effectiveDate": "2022-10-11",
-    "dateKind": "개정",
-    "raw": "부패행위 신고 접수처리 및 신고자 보호 등에 관한 운영규칙(제736호, 개정: 2022. 10. 11.)",
-    "docKey": "부패행위신고접수처리신고자보호등에관한운영규칙",
-    "status": "연혁"
-  },
-  {
-    "boardId": "innerlaw",
-    "postedDate": "2022-10-27",
-    "files": [
-      {
         "key": "49FE494217B0536AB4C7",
         "name": "2022_737_회계규정 시행규칙(221025).hwpx",
         "url": "https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=49FE494217B0536AB4C7"
@@ -3585,23 +3603,5 @@
     "raw": "회계규정 시행규칙(제737호, 개정: 2022. 10. 25.)",
     "docKey": "회계규정시행규칙",
     "status": "연혁"
-  },
-  {
-    "boardId": "innerlaw",
-    "postedDate": "2022-09-29",
-    "files": [
-      {
-        "key": "B4D64E82F9BF51630709",
-        "name": "2022_734_신분증규칙(220928).hwpx",
-        "url": "https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=B4D64E82F9BF51630709"
-      }
-    ],
-    "docName": "신분증규칙",
-    "lawNo": 734,
-    "effectiveDate": "2022-09-28",
-    "dateKind": "개정",
-    "raw": "신분증규칙(제734호, 개정: 2022. 9. 28.)",
-    "docKey": "신분증규칙",
-    "status": "현행"
   }
 ]
