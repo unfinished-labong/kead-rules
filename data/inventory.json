@@ -3411,6 +3411,24 @@
     "postedDate": "2023-01-02",
     "files": [
       {
+        "key": "7A728D15B51B8D922920",
+        "name": "2022_746_보수규정시행규칙(221229).hwpx",
+        "url": "https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=7A728D15B51B8D922920"
+      }
+    ],
+    "docName": "보수규정 시행규칙",
+    "lawNo": 746,
+    "effectiveDate": "2023-01-01",
+    "dateKind": "시행",
+    "raw": "보수규정 시행규칙(규칙 제746호, 시행: 2023. 1. 1.)",
+    "docKey": "보수규정시행규칙",
+    "status": "연혁"
+  },
+  {
+    "boardId": "innerlaw",
+    "postedDate": "2023-01-02",
+    "files": [
+      {
         "key": "3B151B98A55D48485D8D",
         "name": "2022_규정234_퇴직금규정(221228).hwpx",
         "url": "https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=3B151B98A55D48485D8D"
@@ -3444,20 +3462,20 @@
   },
   {
     "boardId": "innerlaw",
-    "postedDate": "2023-01-02",
+    "postedDate": "2022-12-21",
     "files": [
       {
-        "key": "7A728D15B51B8D922920",
-        "name": "2022_746_보수규정시행규칙(221229).hwpx",
-        "url": "https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=7A728D15B51B8D922920"
+        "key": "1917FFCF79CCB78802DD",
+        "name": "2022_745_보조공학기기 지원 업무처리규칙(221221).hwpx",
+        "url": "https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=1917FFCF79CCB78802DD"
       }
     ],
-    "docName": "보수규정 시행규칙",
-    "lawNo": 746,
-    "effectiveDate": "2023-01-01",
-    "dateKind": "시행",
-    "raw": "보수규정 시행규칙(규칙 제746호, 시행: 2023. 1. 1.)",
-    "docKey": "보수규정시행규칙",
+    "docName": "보조공학기기 지원 업무처리규칙",
+    "lawNo": 745,
+    "effectiveDate": "2022-12-21",
+    "dateKind": "제정",
+    "raw": "보조공학기기 지원 업무처리규칙(제745호, 제정: 2022. 12. 21.)",
+    "docKey": "보조공학기기지원업무처리규칙",
     "status": "연혁"
   },
   {
@@ -3476,24 +3494,6 @@
     "dateKind": "제정",
     "raw": "근로지원인 지원 업무처리규칙(제744호, 제정: 2022. 12. 19.)",
     "docKey": "근로지원인지원업무처리규칙",
-    "status": "연혁"
-  },
-  {
-    "boardId": "innerlaw",
-    "postedDate": "2022-12-21",
-    "files": [
-      {
-        "key": "1917FFCF79CCB78802DD",
-        "name": "2022_745_보조공학기기 지원 업무처리규칙(221221).hwpx",
-        "url": "https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=1917FFCF79CCB78802DD"
-      }
-    ],
-    "docName": "보조공학기기 지원 업무처리규칙",
-    "lawNo": 745,
-    "effectiveDate": "2022-12-21",
-    "dateKind": "제정",
-    "raw": "보조공학기기 지원 업무처리규칙(제745호, 제정: 2022. 12. 21.)",
-    "docKey": "보조공학기기지원업무처리규칙",
     "status": "연혁"
   },
   {
